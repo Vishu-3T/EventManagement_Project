@@ -1,0 +1,47 @@
+﻿body {
+    background-color:coral;
+}
+#title{
+    font-family:Arial;
+    font-weight:bold;
+    color:white;
+    font-size:32px;
+}
+.btn-info {
+   width:70px;
+   font-weight:bold;
+}
+p{
+    font-size:17px;
+    font-weight:600;
+}
+
+.card-group .card-body{
+background-color:sandybrown;
+height:200px;
+
+}
+.card-body h5{
+    color:darkslateblue;
+}
+.nav-link{
+    color: black;
+    font-family:Arial;
+   
+    font-size:15px;
+    
+}
+a i{
+    font-size: 13px;
+    font-family: FontAwesome;
+    text-transform: capitalize;
+    margin: 0;
+}
+ /* Register form css*/
+.regLabel1{
+    color: white;
+}
+/*   Login css*/
+.form-check-input{
+    margin-left:30px;
+}

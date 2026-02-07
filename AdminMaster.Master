@@ -1,0 +1,142 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs" Inherits="EventManagement_Project.AdminMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <style>
+        #admin-nav{
+            background:linear-gradient(  120deg,pink,hotpink );
+        }
+         
+        footer{
+           
+            font-size:18px;
+        }
+        .foot-box{
+            height:280px;
+            margin:5px;
+            display:flex;
+            background-color:wheat;
+            flex-direction:row;
+           
+        }
+        .foot-item{
+            margin:15px;
+            width:724px;
+            height:250px;
+            background-color:lavender;
+            border-radius:10px;
+            padding:20px;
+        }
+        .foot-link{
+            color:black;
+            font-size:18px;
+            font-family:Arial;
+            text-decoration:none;
+        }
+        .foot-link:hover{
+            border-bottom:2px solid blue;
+           
+            display:inline;
+        }
+        .foot-link a{
+            text-decoration:none;
+        }
+        #btnLogout{
+    border-radius:10px;
+    padding:6px;
+    color:white;
+    text-transform:uppercase;
+    font-family:Arial;
+    background-color:tomato;
+    margin-left:100px;
+}
+    </style>
+     <link href="MasterPage.css" rel="stylesheet" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="FontAwesome/all.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" />
+    <link href="Bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="Bootstrap/js/bootstrap.min.js"></script>
+    <script src="Bootstrap/js/jquery.slim.min.js"></script>
+    <script src="Bootstrap/js/popper.min.js"></script>
+    <link href="DataTables/css/dataTables.dataTables.min.css" rel="stylesheet" />
+    
+    <script src="Bootstrap/js/jquery.min.js"></script>
+    <script src="Bootstrap/js/jquery.validate.min.js"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+     <form id="form1" runat="server">
+    <div id="container" style="margin-bottom:3px; " >
+        <nav id="admin-nav" class="navbar navbar-expand-lg  p-3 mb-2  text-dark sticky-top" style="margin-bottom:2px;height:52px;position:fixed;width:1528px" >
+  <a class="navbar-brand" href="HomePage.aspx" style="color:black;font-size:26px;font-family:cursive;font-weight:bold" >
+      <img src="Images/pnglogo2.png" style="height:55px;" /> 
+     Moments+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+           <li class="nav-item active" style="margin-top:10px;">
+        <a class="nav-link" href="AllCustomers.aspx"> <p class="fa-solid fa-house" style="font-weight:bold;letter-spacing:1px;font-size:14px;"> Customers </p> <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item active" style="margin-top:10px;">
+        <a class="nav-link" href="Organizer.aspx"> <p class="fa-solid fa-house" style="font-weight:bold;letter-spacing:1px;font-size:14px;"> Organizers </p> <span class="sr-only">(current)</span></a>
+      </li>
+      
+      <li class="nav-item" style="margin-top:10px;">
+        <a class="nav-link" href="EventBookings.aspx"><p  class="fa-solid fa-circle-chevron-down" style="font-weight:bold;letter-spacing:1.4px;font-size:16px;">View Event Bookings </p>  </a>
+      </li>
+        <li class="nav-item" style="margin-top:10px;">
+        <a class="nav-link" href="CateringBookings.aspx"><p class="fa-solid fa-images" style="font-weight:bold;letter-spacing:1.4px;font-size:14px;">View Catering Book. </p></a>
+      </li>
+        
+        <li class="nav-item" style="margin-top:10px;">
+             <a class="nav-link" href="Packages.aspx"><p class="fa-solid fa-user" style="font-weight:bold;letter-spacing:1.4px;font-size:14px;">View Packages</p></a>
+        </li>
+
+    
+      
+    </ul>
+        <div class="ml-auto">
+                <asp:Button ID="btnLogout" runat="server" Text="Logout"
+                            CssClass="btn  " Visible="false" OnClick="btnLogout_Click"         />
+            </div>
+   
+  </div>
+</nav>
+    </div>
+   
+        <div>
+            <asp:ContentPlaceHolder  ID="ContentPlaceHolder1" runat="server">
+
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+     <footer style="width:auto;height:285px;" >
+    
+        <div class="foot-box" style="background-color:white ;">
+            <div class="foot-item">
+                <h1>Quick Links:</h1>
+                <ul style="list-style:none;color:black;">
+                    <li  class="foot-link"><a href="AboutPage.aspx">About Us</a></li>
+                    <li class="foot-link"><a href="ContactUs.aspx">Contact Us</a></li>
+                    <li class="foot-link"><a href="#">Instagram</a></li>
+                    <li class="foot-link"><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+             <div class="foot-item">
+               hello
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
